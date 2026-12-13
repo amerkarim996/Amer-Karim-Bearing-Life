@@ -10,7 +10,7 @@ Live page: https://amerkarim996.github.io/Amer-Karim-Bearing-Life/
 
     L₁₀ = (C/P)^p
 
-where p is 3 for ball bearings and 10/3 for roller bearings. A 30 kN bearing carrying 6 kN is a ratio of 5, so 125 million revolutions; the same ratio on a roller bearing gives 147.4 million, which the page shows when the type is switched.
+where p is 3 for ball bearings and 10/3 for roller bearings. A 30 kN bearing carrying 6 kN is a ratio of 5, so 125 million revolutions; the same ratio on a roller bearing gives 213.7 million, which the page shows when the type is switched.
 
 **Card 2 — the life in hours.** At n rpm,
 
